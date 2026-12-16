@@ -1557,6 +1557,40 @@
     .icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex-shrink: 0; border-radius: 10px; border: 1px solid var(--slate-200); background: var(--slate-50); color: var(--blue); }
     .icon-btn.icon-wa { color: #15803D; }
     .icon-btn:hover { background: var(--slate-200); }
+  /* Perapian tampilan HP (tidak memengaruhi tablet/desktop) */
+    @media (max-width: 599px) {
+      section { padding: 48px 0; }
+      .section-head { margin-bottom: 24px; }
+
+      .hero-cta-group { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .hero-cta-group .btn { padding-left: 8px; padding-right: 8px; text-align: center; }
+      .hero-chips { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      .hero-chips .chip { justify-content: center; }
+
+      .services-grid { gap: 14px; margin-bottom: 40px; }
+
+      .gallery-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .gallery-caption { padding: 8px 10px; font-size: 0.78rem; line-height: 1.4; }
+      .gallery-fallback { padding: 8px; font-size: 0.72rem; }
+
+      .coverage-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .region-card { padding: 12px; gap: 8px; }
+      .region-icon { width: 34px; height: 34px; }
+      .region-card h3 { font-size: 0.95rem; }
+
+      .contact-phone-row { flex-wrap: nowrap; gap: 6px; }
+      .contact-phone-num { min-width: 0; flex: 1; white-space: nowrap; font-size: 0.9rem; }
+
+      .float-wa { width: 52px; height: 52px; padding: 0; justify-content: center; gap: 0; font-size: 0; }
+      .float-wa svg { width: 26px; height: 26px; }
+      .footer { padding-bottom: 88px; }
+    }
+    @media (max-width: 379px) {
+      .contact-phone-row { flex-wrap: wrap; }
+      .contact-phone-num { flex: 0 0 100%; }
+      .region-card { padding: 10px 8px; gap: 6px; }
+      .region-icon { display: none; }
+    }
   </style>
 </head>
 <body>
